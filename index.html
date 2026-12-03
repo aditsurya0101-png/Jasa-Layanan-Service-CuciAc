@@ -1,0 +1,619 @@
+```html
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BimaTeknikAc - Jasa Service & Cuci AC Terpercaya Tangerang</title>
+    <!-- Menggunakan Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        softblue: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            200: '#bae0fd',
+                            300: '#7cc8fb',
+                            400: '#38acf8',
+                            500: '#0e90e9',
+                            600: '#0272c7',
+                            700: '#035ba1',
+                            800: '#074d85',
+                            900: '#0c416e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-softblue-50 text-slate-800 antialiased selection:bg-softblue-200 selection:text-softblue-900">
+
+    <!-- Navbar / Header -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-softblue-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-softblue-400 to-softblue-600 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-snowflake text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-xl font-extrabold tracking-tight text-softblue-900 block leading-none">BimaTeknik<span class="text-softblue-500">Ac</span></span>
+                        <span class="text-xs font-medium text-slate-500">Spesialis AC Tangerang</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#beranda" class="text-sm font-medium text-slate-600 hover:text-softblue-600 transition-colors">Beranda</a>
+                    <a href="#layanan" class="text-sm font-medium text-slate-600 hover:text-softblue-600 transition-colors">Layanan Kami</a>
+                    <a href="#keunggulan" class="text-sm font-medium text-slate-600 hover:text-softblue-600 transition-colors">Keunggulan</a>
+                    <a href="#pesan" class="text-sm font-medium text-slate-600 hover:text-softblue-600 transition-colors">Pesan Jasa</a>
+                    <a href="#kontak" class="text-sm font-medium text-slate-600 hover:text-softblue-600 transition-colors">Kontak & Lokasi</a>
+                </nav>
+
+                <!-- CTA Button Desktop -->
+                <div class="hidden md:flex items-center">
+                    <a href="https://wa.me/6281902276321?text=Halo%20BimaTeknikAc,%20saya%20ingin%20konsultasi/pesan%20layanan%20AC." target="_blank" rel="noopener noreferrer" 
+                       class="inline-flex items-center gap-2 bg-softblue-600 hover:bg-softblue-700 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-sm hover:shadow transition-all">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>0819 - 0227 - 6321</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-3 rounded-xl text-slate-600 hover:bg-softblue-100 hover:text-softblue-700 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-softblue-100 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#beranda" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-softblue-50 hover:text-softblue-600">Beranda</a>
+            <a href="#layanan" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-softblue-50 hover:text-softblue-600">Layanan Kami</a>
+            <a href="#keunggulan" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-softblue-50 hover:text-softblue-600">Keunggulan</a>
+            <a href="#pesan" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-softblue-50 hover:text-softblue-600">Pesan Jasa</a>
+            <a href="#kontak" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-softblue-50 hover:text-softblue-600">Kontak & Lokasi</a>
+            <div class="pt-2 px-2">
+                <a href="https://wa.me/6281902276321?text=Halo%20BimaTeknikAc,%20saya%20ingin%20pesan%20service%20AC." target="_blank" rel="noopener noreferrer"
+                   class="w-full flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-4 rounded-xl shadow-sm">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Chat WhatsApp Sekarang</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative overflow-hidden bg-gradient-to-b from-softblue-100/80 via-softblue-50 to-white pt-10 pb-16 lg:pt-20 lg:pb-24">
+        <!-- Dekorasi Latar -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-80 h-80 rounded-full bg-softblue-200/40 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-72 h-72 rounded-full bg-softblue-300/30 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Teks Hero -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-softblue-200 text-softblue-700 text-xs sm:text-sm font-semibold shadow-sm mb-6">
+                        <span class="w-2 h-2 rounded-full bg-softblue-500 animate-pulse"></span>
+                        <span>Melayani Area Karang Tengah, Tangerang & Sekitarnya</span>
+                    </div>
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-softblue-950 tracking-tight leading-tight mb-5">
+                        Udara Sejuk Kembali Maksimal Bersama <span class="text-softblue-600">BimaTeknikAc</span>
+                    </h1>
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
+                        Solusi profesional untuk jasa cuci AC, service AC tidak dingin, isi ulang freon, hingga bongkar pasang AC rumah & kantor. Dikerjakan oleh teknisi berpengalaman, jujur, dan bergaransi.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#pesan" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-softblue-600 hover:bg-softblue-700 text-white font-semibold px-7 py-4 rounded-2xl shadow-lg shadow-softblue-600/20 transition-all hover:-translate-y-0.5">
+                            <i class="fa-solid fa-calendar-check"></i>
+                            <span>Booking Jadwal Service</span>
+                        </a>
+                        <a href="https://wa.me/6281902276321?text=Halo%20BimaTeknikAc,%20saya%20mau%20tanya%20layanan%20AC." target="_blank" rel="noopener noreferrer" 
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-softblue-50 text-softblue-800 border border-softblue-200 font-semibold px-7 py-4 rounded-2xl shadow-sm transition-all">
+                            <i class="fa-brands fa-whatsapp text-green-600 text-xl"></i>
+                            <span>0819 - 0227 - 6321</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="mt-10 pt-8 border-t border-softblue-200/70 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl font-extrabold text-softblue-700">100%</p>
+                            <p class="text-xs sm:text-sm text-slate-500">Teknisi Jujur</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-extrabold text-softblue-700">Cepat</p>
+                            <p class="text-xs sm:text-sm text-slate-500">Respon Tanggap</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-extrabold text-softblue-700">Garansi</p>
+                            <p class="text-xs sm:text-sm text-slate-500">Pengerjaan Rapi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ilustrasi / Gambar Hero -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-white p-4 sm:p-6 rounded-3xl shadow-xl border border-softblue-100">
+                        <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-softblue-100 relative">
+                            <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x600/bae0fd/0c416e?text=Layanan+Service+%26+Cuci+AC'" 
+                                 alt="Teknisi Service AC BimaTeknikAc" 
+                                 class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-softblue-950/60 via-transparent to-transparent"></div>
+                            <div class="absolute bottom-4 left-4 right-4 text-white">
+                                <span class="inline-block px-3 py-1 bg-softblue-500/90 backdrop-blur-sm text-xs font-semibold rounded-lg mb-1">Siap Panggilan ke Rumah</span>
+                                <p class="text-sm font-medium text-softblue-50">Karang Mulya, Karang Tengah - Kota Tangerang</p>
+                            </div>
+                        </div>
+
+                        <!-- Floating Card Info -->
+                        <div class="mt-4 flex items-center justify-between bg-softblue-50 p-4 rounded-2xl border border-softblue-100">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-softblue-200 text-softblue-800 flex items-center justify-center">
+                                    <i class="fa-solid fa-headset text-lg"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-500 font-medium">Layanan Pelanggan & WA</p>
+                                    <p class="text-sm font-bold text-softblue-900">0819 - 0227 - 6321</p>
+                                </div>
+                            </div>
+                            <a href="tel:081902276321" class="p-3 bg-white hover:bg-softblue-600 text-softblue-600 hover:text-white rounded-xl border border-softblue-200 transition-colors" title="Telepon Langsung">
+                                <i class="fa-solid fa-phone"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan Kami Section -->
+    <section id="layanan" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-wider text-softblue-600 bg-softblue-100 px-3.5 py-1.5 rounded-full">Daftar Layanan</span>
+                <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold text-softblue-950">Layanan Perawatan & Perbaikan AC</h2>
+                <p class="mt-3 text-slate-600 text-sm sm:text-base">Kami menangani berbagai merek AC (Split, Inverter, Cassette, Standing Floor) dengan peralatan lengkap dan standar kebersihan tinggi.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Card 1: Cuci AC -->
+                <div class="bg-softblue-50/70 hover:bg-softblue-50 border border-softblue-100 hover:border-softblue-300 rounded-3xl p-7 transition-all hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-softblue-200/80 text-softblue-700 flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-spray-can-sparkles text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-softblue-950 mb-2">Cuci AC (Cleaning)</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Pembersihan menyeluruh pada unit indoor (evaporator, filter, saluran pembuangan) dan outdoor (kondensor) agar AC kembali dingin, hemat listrik, dan bebas bau apek.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-softblue-200/60 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-softblue-700 bg-white px-3 py-1 rounded-lg border border-softblue-100">Rekomendasi 3 Bulan Sekali</span>
+                        <button onclick="pilihLayanan('Cuci AC (Cleaning)')" class="text-sm font-bold text-softblue-600 hover:text-softblue-800 inline-flex items-center gap-1 p-2">
+                            Pesan <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Service AC Tidak Dingin / Bocor -->
+                <div class="bg-softblue-50/70 hover:bg-softblue-50 border border-softblue-100 hover:border-softblue-300 rounded-3xl p-7 transition-all hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-softblue-200/80 text-softblue-700 flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-screwdriver-wrench text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-softblue-950 mb-2">Service & Perbaikan AC</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Mengatasi masalah AC kurang dingin, unit indoor meneteskan air (bocor), AC mati total, suara berisik, error modul PCB, maupun penggantian kapasitor dan kompresor.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-softblue-200/60 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-softblue-700 bg-white px-3 py-1 rounded-lg border border-softblue-100">Pengecekan Akurat</span>
+                        <button onclick="pilihLayanan('Service & Perbaikan AC')" class="text-sm font-bold text-softblue-600 hover:text-softblue-800 inline-flex items-center gap-1 p-2">
+                            Pesan <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Isi & Tambah Freon -->
+                <div class="bg-softblue-50/70 hover:bg-softblue-50 border border-softblue-100 hover:border-softblue-300 rounded-3xl p-7 transition-all hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-softblue-200/80 text-softblue-700 flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-gauge-high text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-softblue-950 mb-2">Isi / Tambah Freon AC</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Pengisian dan penambahan tekanan gas freon (R32, R410A, dan R22) sesuai standar pabrikan sekaligus pengecekan kebocoran pipa instalasi sebelum pengisian.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-softblue-200/60 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-softblue-700 bg-white px-3 py-1 rounded-lg border border-softblue-100">R32 / R410A / R22</span>
+                        <button onclick="pilihLayanan('Isi / Tambah Freon AC')" class="text-sm font-bold text-softblue-600 hover:text-softblue-800 inline-flex items-center gap-1 p-2">
+                            Pesan <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 4: Bongkar Pasang AC -->
+                <div class="bg-softblue-50/70 hover:bg-softblue-50 border border-softblue-100 hover:border-softblue-300 rounded-3xl p-7 transition-all hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-softblue-200/80 text-softblue-700 flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-truck-ramp-box text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-softblue-950 mb-2">Bongkar Pasang AC</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Jasa pemindahan unit AC lama ke lokasi baru maupun pemasangan unit AC baru dengan instalasi pipa tembaga, kabel, dan vakum sistem yang rapi dan aman.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-softblue-200/60 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-softblue-700 bg-white px-3 py-1 rounded-lg border border-softblue-100">Instalasi Rapi & Aman</span>
+                        <button onclick="pilihLayanan('Bongkar Pasang AC')" class="text-sm font-bold text-softblue-600 hover:text-softblue-800 inline-flex items-center gap-1 p-2">
+                            Pesan <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 5: Overhaul / Cuci Besar -->
+                <div class="bg-softblue-50/70 hover:bg-softblue-50 border border-softblue-100 hover:border-softblue-300 rounded-3xl p-7 transition-all hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-softblue-200/80 text-softblue-700 flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-water text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-softblue-950 mb-2">Cuci Besar (Overhaul)</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Penurunan unit indoor untuk pembersihan total kerak lendir membandel di bagian belakang talang air yang tidak terjangkau cuci biasa, solusi tuntas AC bocor berulang.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-softblue-200/60 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-softblue-700 bg-white px-3 py-1 rounded-lg border border-softblue-100">Bersih Menyeluruh</span>
+                        <button onclick="pilihLayanan('Cuci Besar (Overhaul)')" class="text-sm font-bold text-softblue-600 hover:text-softblue-800 inline-flex items-center gap-1 p-2">
+                            Pesan <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 6: Perawatan Rutin Kantor / Ruko -->
+                <div class="bg-softblue-50/70 hover:bg-softblue-50 border border-softblue-100 hover:border-softblue-300 rounded-3xl p-7 transition-all hover:shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-softblue-200/80 text-softblue-700 flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-building-circle-check text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-softblue-950 mb-2">Maintenance Berkala</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Layanan perawatan rutin untuk rumah tinggal, kontrakan/kos, ruko, tempat ibadah, maupun perkantoran di wilayah Karang Tengah dan Kota Tangerang.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-softblue-200/60 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-softblue-700 bg-white px-3 py-1 rounded-lg border border-softblue-100">Rumah & Komersial</span>
+                        <button onclick="pilihLayanan('Maintenance Berkala')" class="text-sm font-bold text-softblue-600 hover:text-softblue-800 inline-flex items-center gap-1 p-2">
+                            Pesan <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keunggulan Section -->
+    <section id="keunggulan" class="py-16 lg:py-20 bg-softblue-100/60 border-y border-softblue-200/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-softblue-950">Mengapa Memilih BimaTeknikAc?</h2>
+                <p class="mt-2 text-slate-600 text-sm sm:text-base">Kepuasan dan kenyamanan udara di ruangan Anda adalah prioritas utama kami.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-softblue-100 text-center">
+                    <div class="w-12 h-12 mx-auto rounded-2xl bg-softblue-100 text-softblue-600 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-shield-halved text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-softblue-950 mb-2">Jujur & Transparan</h3>
+                    <p class="text-xs sm:text-sm text-slate-600">Diagnosa kerusakan apa adanya tanpa mengada-ada penggantian sparepart atau isi freon jika tidak perlu.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-softblue-100 text-center">
+                    <div class="w-12 h-12 mx-auto rounded-2xl bg-softblue-100 text-softblue-600 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-broom text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-softblue-950 mb-2">Kerja Bersih & Rapi</h3>
+                    <p class="text-xs sm:text-sm text-slate-600">Menggunakan plastik pelindung (cover cuci AC) sehingga dinding dan lantai rumah Anda tetap bersih.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-softblue-100 text-center">
+                    <div class="w-12 h-12 mx-auto rounded-2xl bg-softblue-100 text-softblue-600 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-location-dot text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-softblue-950 mb-2">Teknisi Lokal Terdekat</h3>
+                    <p class="text-xs sm:text-sm text-slate-600">Berlokasi di Karang Mulya, Karang Tengah sehingga lebih cepat tiba ke lokasi Anda di Tangerang.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-softblue-100 text-center">
+                    <div class="w-12 h-12 mx-auto rounded-2xl bg-softblue-100 text-softblue-600 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-award text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-softblue-950 mb-2">Bergaransi</h3>
+                    <p class="text-xs sm:text-sm text-slate-600">Setiap pekerjaan perbaikan dan pemasangan dilengkapi garansi untuk ketenangan Anda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Booking Langsung ke WhatsApp -->
+    <section id="pesan" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-softblue-50 to-softblue-100/80 border border-softblue-200 rounded-3xl p-6 sm:p-10 shadow-lg">
+                <div class="text-center mb-8">
+                    <span class="text-xs font-bold uppercase tracking-wider text-softblue-700 bg-white px-3.5 py-1.5 rounded-full shadow-sm">Pemesanan Mudah</span>
+                    <h2 class="mt-3 text-2xl sm:text-3xl font-extrabold text-softblue-950">Pesan Layanan BimaTeknikAc</h2>
+                    <p class="mt-2 text-slate-600 text-sm sm:text-base">Isi formulir singkat di bawah ini, data Anda akan langsung terhubung ke WhatsApp kami untuk konfirmasi jadwal.</p>
+                </div>
+
+                <!-- Notifikasi Validasi (Pengganti alert) -->
+                <div id="form-feedback" class="hidden mb-6 p-4 rounded-2xl text-sm font-medium"></div>
+
+                <form id="booking-form" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="nama" class="block text-sm font-semibold text-softblue-950 mb-1.5">Nama Lengkap *</label>
+                            <input type="text" id="nama" required placeholder="Contoh: Budi Santoso" 
+                                   class="w-full px-4 py-3 rounded-xl bg-white border border-softblue-200 text-slate-800 focus:outline-none focus:ring-2 focus:ring-softblue-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="layanan-pilih" class="block text-sm font-semibold text-softblue-950 mb-1.5">Jenis Layanan *</label>
+                            <select id="layanan-pilih" class="w-full px-4 py-3 rounded-xl bg-white border border-softblue-200 text-slate-800 focus:outline-none focus:ring-2 focus:ring-softblue-500 focus:border-transparent">
+                                <option value="Cuci AC (Cleaning)">Cuci AC (Cleaning)</option>
+                                <option value="Service & Perbaikan AC">Service & Perbaikan AC (Tidak Dingin / Bocor)</option>
+                                <option value="Isi / Tambah Freon AC">Isi / Tambah Freon AC</option>
+                                <option value="Bongkar Pasang AC">Bongkar Pasang AC</option>
+                                <option value="Cuci Besar (Overhaul)">Cuci Besar (Overhaul)</option>
+                                <option value="Maintenance Berkala">Maintenance Berkala</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="jumlah-unit" class="block text-sm font-semibold text-softblue-950 mb-1.5">Jumlah Unit AC</label>
+                            <input type="text" id="jumlah-unit" placeholder="Contoh: 2 Unit AC Split 1 PK" 
+                                   class="w-full px-4 py-3 rounded-xl bg-white border border-softblue-200 text-slate-800 focus:outline-none focus:ring-2 focus:ring-softblue-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="jadwal" class="block text-sm font-semibold text-softblue-950 mb-1.5">Rencana Hari / Jam</label>
+                            <input type="text" id="jadwal" placeholder="Contoh: Besok pagi jam 09.00" 
+                                   class="w-full px-4 py-3 rounded-xl bg-white border border-softblue-200 text-slate-800 focus:outline-none focus:ring-2 focus:ring-softblue-500 focus:border-transparent">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="alamat-pelanggan" class="block text-sm font-semibold text-softblue-950 mb-1.5">Alamat Lengkap Lokasi *</label>
+                        <textarea id="alamat-pelanggan" rows="2" required placeholder="Masukkan jalan, nomor rumah, RT/RW, kelurahan/kecamatan..." 
+                                  class="w-full px-4 py-3 rounded-xl bg-white border border-softblue-200 text-slate-800 focus:outline-none focus:ring-2 focus:ring-softblue-500 focus:border-transparent"></textarea>
+                    </div>
+
+                    <div>
+                        <label for="keluhan" class="block text-sm font-semibold text-softblue-950 mb-1.5">Keluhan / Catatan Tambahan (Opsional)</label>
+                        <input type="text" id="keluhan" placeholder="Contoh: AC netes air di bagian dalam, merk Daikin" 
+                               class="w-full px-4 py-3 rounded-xl bg-white border border-softblue-200 text-slate-800 focus:outline-none focus:ring-2 focus:ring-softblue-500 focus:border-transparent">
+                    </div>
+
+                    <button type="submit" 
+                            class="w-full flex items-center justify-center gap-3 bg-green-600 hover:bg-green-700 text-white font-bold text-base py-4 px-6 rounded-2xl shadow-md hover:shadow-lg transition-all">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <span>Kirim Pesanan via WhatsApp</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak & Alamat Section -->
+    <section id="kontak" class="py-16 bg-softblue-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-6 space-y-6">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-lg bg-softblue-800 text-softblue-200 text-xs font-semibold mb-3">Hubungi Kami</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">BimaTeknikAc</h2>
+                        <p class="mt-2 text-softblue-200 text-sm sm:text-base leading-relaxed">
+                            Siap melayani panggilan jasa cuci AC dan perbaikan AC untuk wilayah Karang Mulya, Karang Tengah, Ciledug, Cipondoh, dan seluruh area Kota Tangerang.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- Alamat -->
+                        <div class="flex items-start gap-4 bg-softblue-800/60 p-4 rounded-2xl border border-softblue-700/60">
+                            <div class="w-11 h-11 rounded-xl bg-softblue-700 text-softblue-200 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-map-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-sm sm:text-base">Alamat Bengkel / Operasional</h3>
+                                <p class="text-softblue-100 text-sm mt-1 leading-relaxed">
+                                    Karang Mulya, Kecamatan Karang Tengah, Kota Tangerang, Banten, RT/RW 003/005
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Telepon / WA -->
+                        <div class="flex items-start gap-4 bg-softblue-800/60 p-4 rounded-2xl border border-softblue-700/60">
+                            <div class="w-11 h-11 rounded-xl bg-green-600/20 text-green-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-bold text-white text-sm sm:text-base">Telepon & WhatsApp</h3>
+                                <p class="text-softblue-100 text-base font-semibold mt-1">0819 - 0227 - 6321</p>
+                                <div class="mt-3 flex flex-wrap gap-2">
+                                    <a href="https://wa.me/6281902276321" target="_blank" rel="noopener noreferrer" 
+                                       class="inline-flex items-center gap-1.5 text-xs font-semibold bg-green-600 hover:bg-green-500 text-white px-3.5 py-2 rounded-xl transition-colors">
+                                        <i class="fa-brands fa-whatsapp"></i> Chat WA
+                                    </a>
+                                    <button onclick="salinNomor()" 
+                                            class="inline-flex items-center gap-1.5 text-xs font-semibold bg-softblue-700 hover:bg-softblue-600 text-white px-3.5 py-2 rounded-xl transition-colors">
+                                        <i class="fa-regular fa-copy"></i> <span id="teks-salin">Salin Nomor</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Jam Operasional -->
+                        <div class="flex items-start gap-4 bg-softblue-800/60 p-4 rounded-2xl border border-softblue-700/60">
+                            <div class="w-11 h-11 rounded-xl bg-softblue-700 text-softblue-200 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-regular fa-clock text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-sm sm:text-base">Jam Operasional</h3>
+                                <p class="text-softblue-100 text-sm mt-1">Senin – Minggu: 08.00 – 20.00 WIB</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Peta Lokasi Karang Mulya, Karang Tengah -->
+                <div class="lg:col-span-6">
+                    <div class="bg-softblue-800 p-3 rounded-3xl border border-softblue-700 shadow-xl">
+                        <div class="w-full h-80 sm:h-96 rounded-2xl overflow-hidden bg-softblue-950 relative">
+                            <iframe 
+                                title="Peta Lokasi BimaTeknikAc Karang Mulya Karang Tengah Tangerang"
+                                src="https://maps.google.com/maps?q=Karang%20Mulya,%20Karang%20Tengah,%20Kota%20Tangerang,%20Banten&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                                class="w-full h-full border-0" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-softblue-950 text-softblue-300 py-8 border-t border-softblue-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
+            <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-snowflake text-softblue-400"></i>
+                <span class="font-bold text-white">BimaTeknikAc</span>
+                <span class="text-xs text-softblue-400">| Jasa Service & Cuci AC Tangerang</span>
+            </div>
+            <p class="text-xs text-softblue-400">
+                &copy; <span id="tahun-sekarang"></span> BimaTeknikAc. Karang Mulya, Karang Tengah, Kota Tangerang.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Mobile & Desktop) -->
+    <a href="https://wa.me/6281902276321?text=Halo%20BimaTeknikAc,%20saya%20ingin%20memesan%20jasa%20AC." target="_blank" rel="noopener noreferrer" 
+       aria-label="Hubungi BimaTeknikAc via WhatsApp"
+       class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-green-600 hover:bg-green-700 text-white font-semibold px-4 py-3.5 rounded-full shadow-xl hover:scale-105 transition-all">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span class="hidden sm:inline text-sm">Chat WA Sekarang</span>
+    </a>
+
+    <!-- JavaScript Interaktif -->
+    <script>
+        // Set tahun otomatis di footer
+        document.getElementById('tahun-sekarang').textContent = new Date().getFullYear();
+
+        // Toggle Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Fungsi Pilih Layanan dari Kartu ke Formulir
+        function pilihLayanan(namaLayanan) {
+            const selectLayanan = document.getElementById('layanan-pilih');
+            selectLayanan.value = namaLayanan;
+            const sectionPesan = document.getElementById('pesan');
+            sectionPesan.scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('nama').focus();
+        }
+
+        // Fungsi Salin Nomor Telepon menggunakan execCommand (aman di dalam iframe)
+        function salinNomor() {
+            const nomor = "081902276321";
+            const tempInput = document.createElement("input");
+            tempInput.value = nomor;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand("copy");
+                const teksSalin = document.getElementById("teks-salin");
+                teksSalin.textContent = "Tersalin!";
+                setTimeout(() => {
+                    teksSalin.textContent = "Salin Nomor";
+                }, 2500);
+            } catch (err) {
+                console.error("Gagal menyalin nomor:", err);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // Proses Form Pemesanan ke WhatsApp
+        const bookingForm = document.getElementById('booking-form');
+        const feedbackBox = document.getElementById('form-feedback');
+
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const nama = document.getElementById('nama').value.trim();
+            const layanan = document.getElementById('layanan-pilih').value;
+            const jumlahUnit = document.getElementById('jumlah-unit').value.trim() || 'Belum ditentukan';
+            const jadwal = document.getElementById('jadwal').value.trim() || 'Secepatnya';
+            const alamat = document.getElementById('alamat-pelanggan').value.trim();
+            const keluhan = document.getElementById('keluhan').value.trim() || '-';
+
+            if (!nama || !alamat) {
+                feedbackBox.className = "mb-6 p-4 rounded-2xl text-sm font-medium bg-red-100 text-red-800 border border-red-200 block";
+                feedbackBox.textContent = "Mohon lengkapi Nama Lengkap dan Alamat Lokasi Anda terlebih dahulu.";
+                return;
+            }
+
+            feedbackBox.className = "mb-6 p-4 rounded-2xl text-sm font-medium bg-softblue-200 text-softblue-900 border border-softblue-300 block";
+            feedbackBox.textContent = "Mengarahkan ke WhatsApp BimaTeknikAc...";
+
+            const pesanWA = 
+`Halo *BimaTeknikAc*, saya ingin memesan layanan AC dengan detail berikut:
+
+• *Nama:* ${nama}
+• *Layanan:* ${layanan}
+• *Jumlah/Tipe AC:* ${jumlahUnit}
+• *Rencana Jadwal:* ${jadwal}
+• *Alamat:* ${alamat}
+• *Keluhan/Catatan:* ${keluhan}
+
+Mohon informasi ketersediaan teknisinya. Terima kasih.`;
+
+            const nomorTujuan = "6281902276321";
+            const urlWA = `https://wa.me/${nomorTujuan}?text=${encodeURIComponent(pesanWA)}`;
+            
+            window.open(urlWA, '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+</html>
+
+```
